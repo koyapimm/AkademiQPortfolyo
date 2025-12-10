@@ -1,0 +1,43 @@
+﻿@model List<AkademiQPortfolyo.Data.SkillsTable>
+
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/AdminLayout/Index.cshtml";
+}
+
+<h1>Index</h1>
+
+<div class="container">
+
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>SkillID</th>
+                @* <th>PersonID</th> *@
+                <th>Skill Name</th>
+                <th>Skill Degree</th>
+                <th>Güncelle</th>
+                <th>Sil</th>
+
+            </tr>
+
+        </thead>
+        <tbody>
+            @* döngü kuracağız *@
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.SkillId</td>
+                    @* <td>@item.PersonId</td> *@
+                    <td>@item.SkillName</td>
+                    <td>@item.SkillDegree</td>
+                    <td><a class="btn btn-primary" href="/Skill/UpdateSkill/@item.SkillId"/>Güncelle</td>
+                    <td><a class="btn btn-danger" href="/Skill/DeleteSkill/@item.SkillId"/>Sil</td>
+                </tr>
+            }
+
+        </tbody>
+</table>
+
+</div>
+

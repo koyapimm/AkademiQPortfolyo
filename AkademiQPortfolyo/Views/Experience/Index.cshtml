@@ -1,0 +1,54 @@
+﻿
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/AdminLayout/Index.cshtml";
+}
+
+<div class="container">  
+
+    <table class="table table-bordered">
+
+        <thead>
+            <tr>
+                <td>ExperienceID</td>
+                <td>Title</td>
+                <td>Level</td>
+                <td>Created Date</td>
+                <td>Güncelle</td>
+                <td>Sil</td>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>3</td>
+                <td>C#</td>
+                <td>85</td>
+                <td>01.01.2020</td>
+                <td><a href="/Experience/UpdateExperince/" class="btn btn-success">Güncelle</a></td>
+                <td><a href="/Experience/DeleteExperince/" class="btn btn-danger">Sil</a></td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>C</td>
+                <td>60</td>
+                <td>02.01.2021</td>
+                <td><a href="/Experience/UpdateExperince/" class="btn btn-success">Güncelle</a></td>
+                <td><a href="/Experience/DeleteExperince/" class="btn btn-danger">Sil</a></td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Python</td>
+                <td>85</td>
+                <td>01.01.2020</td>
+                <td><a href="/Experience/UpdateExperince/" class="btn btn-success">Güncelle</a></td>
+                <td><a href="/Experience/DeleteExperince/" class="btn btn-danger">Sil</a></td>
+            </tr>
+        </tbody>
+
+    </table>
+
+    <a href="/Experience/CreateExperince" class="btn btn-secondary">Yeni Deneyim Ekle</a>
+
+</div>
+

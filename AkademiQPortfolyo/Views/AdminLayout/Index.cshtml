@@ -1,0 +1,28 @@
+﻿<!DOCTYPE html>
+<html>
+
+<head>
+    @await Component.InvokeAsync("AdminHead")
+</head>
+
+<body>
+    <div class="wrapper">
+        <!-- Sidebar  -->
+        <nav id="sidebar">
+            @await Component.InvokeAsync("AdminSidebar")
+        </nav>
+
+        <!-- Page Content  -->
+        <div id="content">
+
+            @await Component.InvokeAsync("AdminContent")
+
+            @RenderBody()
+
+        </div>
+    </div>
+
+    @await Component.InvokeAsync("AdminScripts")
+</body>
+
+</html>
